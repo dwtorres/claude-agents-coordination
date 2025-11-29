@@ -1,6 +1,6 @@
 # Report Registry
 
-**Last Updated:** 2025-11-15 (Stage 1 Ingestion Layer Restructuring - 100% COMPLETE - Ready for Stage 1.5)
+**Last Updated:** 2025-11-29 (Cerner Millennium Data Model Complete Analysis)
 
 > **Purpose:** Central index of all active reports. All agents check here first to find relevant context.
 
@@ -12,6 +12,9 @@
 
 | Report | Date | Status | Summary |
 |--------|------|--------|---------|
+| [analysis-cerner-clinical-data-flow-20251129.md](analysis/analysis-cerner-clinical-data-flow-20251129.md) | 2025-11-29 | Active | Comprehensive documentation of clinical data flow in Cerner Millennium covering patient journey (encounters), clinical events, order management, documentation storage, and diagnosis/procedure coding with complete workflow examples |
+| [analysis-cerner-reference-tables-20251129.md](analysis/analysis-cerner-reference-tables-20251129.md) | 2025-11-29 | Active | Comprehensive documentation of Cerner Millennium reference/lookup tables including CODE_VALUE, CODE_SET, CODE_VALUE_ALIAS, metadata tables, and practical SQL query patterns |
+| [analysis-cerner-erd-diagram-20251129.md](analysis/analysis-cerner-erd-diagram-20251129.md) | 2025-11-29 | Active | Mermaid ERD diagram showing Cerner Millennium core entity relationships with detailed attribute documentation |
 
 
 _Add new analysis reports here as they're created_
